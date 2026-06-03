@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+.next/
+
+# env (secrets)
+.env
+.env.local
+.env*.local
+
+# local deal storage (until Supabase is set up)
+data/
+
+# local editor/tool config
+.cursor/
+
+# misc
+.DS_Store
+*.log
